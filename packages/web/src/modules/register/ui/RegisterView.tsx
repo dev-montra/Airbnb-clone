@@ -3,6 +3,7 @@ import { Form as AntForm, Icon, Button } from "antd";
 import { withFormik, FormikErrors, FormikProps, Field, Form } from "formik";
 import { validUserSchema } from "@abb/common";
 import { InputField } from "../../shared/InputField";
+import { Link } from "react-router-dom";
 
 const FormItem = AntForm.Item;
 
@@ -52,7 +53,7 @@ class C extends React.PureComponent<FormikProps<FormValues> & Props> {
             </Button>
           </FormItem>
           <FormItem>
-            Or <a href="">login now!</a>
+            Or <Link to="/login">login now!</Link>
           </FormItem>
         </div>
       </Form>
